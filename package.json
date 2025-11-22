@@ -1,0 +1,12 @@
+{
+  "name": "zeabur-backend",
+  "version": "1.0.0",
+  "description": "zeabur 後端 api 練習",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "wenhsi",
+  "license": "ISC"
+}
